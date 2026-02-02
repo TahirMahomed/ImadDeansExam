@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Book Review App</string>
+    <string name="add_book">Add Book Review</string>
+    <string name="view_details">View Detailed Review</string>
+    <string name="exit_app">Exit App</string>
+    <string name="display_books">Display Book List</string>
+    <string name="calculate_average">Calculate Average Rating</string>
+    <string name="return_to_main">Return to Main Screen</string>
+</resources>

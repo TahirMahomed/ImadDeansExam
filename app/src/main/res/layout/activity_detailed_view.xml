@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Screen Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📊 Detailed Book Review"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/teal_700"
+            android:layout_marginBottom="30dp"
+            android:layout_gravity="center_horizontal"/>
+
+        <!-- Buttons Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="20dp">
+
+            <!-- Button 1: Display Books -->
+            <Button
+                android:id="@+id/btnDisplayBooks"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="📚 Display Book List"
+                android:textSize="16sp"
+                android:backgroundTint="@color/purple_500"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- Button 2: Calculate Average -->
+            <Button
+                android:id="@+id/btnCalculateAverage"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="📈 Calculate Average Rating"
+                android:textSize="16sp"
+                android:backgroundTint="@color/orange_500"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- Button 3: Return to Main -->
+            <Button
+                android:id="@+id/btnReturn"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="↩️ Return to Main Screen"
+                android:textSize="16sp"
+                android:backgroundTint="@color/blue_500"
+                android:textColor="@android:color/white"/>
+
+        </LinearLayout>
+
+        <!-- Average Rating Display -->
+        <TextView
+            android:id="@+id/tvAverageRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Average Rating: Click 'Calculate' button"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/card_background"
+            android:textColor="@android:color/black"/>
+
+        <!-- Book List Display -->
+        <TextView
+            android:id="@+id/tvBookList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book list will appear here\nClick 'Display Book List' button"
+            android:textSize="14sp"
+            android:gravity="start"
+            android:padding="15dp"
+            android:background="@drawable/card_background"
+            android:textColor="@android:color/black"
+            android:minLines="10"/>
+
+    </LinearLayout>
+</ScrollView>
+
